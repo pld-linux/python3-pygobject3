@@ -7,12 +7,12 @@
 Summary:	Python 3 bindings for GObject library
 Summary(pl.UTF-8):	Wiązania Pythona 3 do biblioteki GObject
 Name:		python3-pygobject3
-Version:	3.58.1
+Version:	3.58.2
 Release:	1
 License:	LGPL v2+
 Group:		Libraries/Python
 Source0:	https://download.gnome.org/sources/pygobject/3.58/%{module}-%{version}.tar.gz
-# Source0-md5:	742348793a7082081b33abe91e76840a
+# Source0-md5:	31cb5e7ba38eacd0f4611f1486f67c06
 URL:		https://pygobject.gnome.org/
 BuildRequires:	cairo-gobject-devel
 BuildRequires:	gcc >= 5:3.2
